@@ -17,6 +17,7 @@ public sealed class CheatMenuMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         Purpose = context.RngPurpose;
         OriginalTexts.Add(context);
         var rules = new GameRules(context, context.Population.Bodies.Constants);
@@ -28,7 +29,7 @@ public sealed class CheatMenuMod : IMod
         context.AddConsoleCommand("cheat-menu", "cheat-menu", "Toggle the cheat window if its hotkey is in use.", _ =>
         {
             window.Toggle();
-            return "Cheat Menu toggled.";
+            return global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Окно читов переключено." : "Cheat Menu toggled.";
         });
         context.AddKeyAction("recover", "Restore cheat menu shortcut and open", _ => window.Recover(),
             Binding.Of(Key.F8).With(KeyModifiers.Ctrl | KeyModifiers.Shift));

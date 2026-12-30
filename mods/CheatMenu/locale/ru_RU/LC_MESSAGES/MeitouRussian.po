@@ -1,0 +1,448 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Cheat menu"
+msgstr "Меню читов"
+
+msgid "Toggle the cheat window if its hotkey is in use."
+msgstr "Переключите окно чита, если его горячий ключ используется."
+
+msgid "Cheat Menu toggled."
+msgstr "Окно читов переключено."
+
+msgid "Restore cheat menu shortcut and open"
+msgstr "Восстановить чит меню ярлык и открыть"
+
+msgid "CheatMenu: restock: click a trader first"
+msgstr "CheatMenu: Restock: сначала нажмите на трейдера"
+
+msgid "CheatMenu: take over: the selected character is in no town"
+msgstr "CheatMenu: взять на себя управление: выбранный персонаж не в городе"
+
+msgid "CheatMenu: took over "
+msgstr "ЧитМену: взял на себя "
+
+msgid "CheatMenu: alarm: the selected character is in no town"
+msgstr "CheatMenu: будильник: выбранного персонажа нет в городе"
+
+msgid "Heal squad"
+msgstr "Вылечить отряд"
+
+msgid "+10,000 cats"
+msgstr "+10 000 катов"
+
+msgid "Set cats to the amount above"
+msgstr "Задать указанную сумму в катах"
+
+msgid "Menu key"
+msgstr "Клавиша меню"
+
+msgid "Restore lost limbs"
+msgstr "Восстановить утраченные конечности"
+
+msgid "Wake up squad"
+msgstr "Разбудить отряд"
+
+msgid "Fill hunger (squad)"
+msgstr "Накормить отряд"
+
+msgid "Free slaves, remove shackles"
+msgstr "Освободить рабов и снять кандалы"
+
+msgid "Clear bounties"
+msgstr "Снять награды за поимку"
+
+msgid "Max skills (selected)"
+msgstr "Повысить навыки выбранных до максимума"
+
+msgid "Edit skills (selected)..."
+msgstr "Изменить навыки выбранных…"
+
+msgid "Edit appearance and race"
+msgstr "Редактировать внешность и расу"
+
+msgid "Rename character"
+msgstr "Переименовать персонажа"
+
+msgid "Rename squad"
+msgstr "Переименовать отряд"
+
+msgid "No hunger: toggle selected"
+msgstr "Нет голода: выбор палки"
+
+msgid "Teleport selected to camera"
+msgstr "Телепорт выбран для фотоаппарата"
+
+msgid "Clone selected character"
+msgstr "Клонировать персонажа"
+
+msgid "Animal: next age stage"
+msgstr "Животное: следующий возрастной этап"
+
+msgid "Recruit selected NPC"
+msgstr "Завербовать персонажа"
+
+msgid "Recruit selected, new squad"
+msgstr "Выбранный состав, новый состав"
+
+msgid "Knock out selected"
+msgstr "Оглушить выбранных"
+
+msgid "Remove limbs (selected)"
+msgstr "Удалить конечности у выбранных"
+
+msgid "Kill selected NPC"
+msgstr "Убить выбранного персонажа"
+
+msgid "Despawn selected NPC"
+msgstr "Убрать персонажа из мира"
+
+msgid "Learn all blueprints"
+msgstr "Изучить все чертежи"
+
+msgid "Finish buildings near camera"
+msgstr "Постройка рядом с камерой"
+
+msgid "Reveal all towns"
+msgstr "Показать все города"
+
+msgid "Game speed"
+msgstr "Скорость игры"
+
+msgid "Skip to morning (7:00)"
+msgstr "До утра (7:00)"
+
+msgid "Skip to night (21:00)"
+msgstr "До ночи (21:00)"
+
+msgid "Random skills for every NPC"
+msgstr "Случайные навыки для каждого NPC"
+
+msgid "All factions at war"
+msgstr "Все фракции на войне"
+
+msgid "Everyone hates you"
+msgstr "Все тебя ненавидят."
+
+msgid "Heal everyone near camera"
+msgstr "Вылечить всех рядом с камерой"
+
+msgid "Recruit everyone near camera"
+msgstr "Наймите всех рядом с камерой"
+
+msgid "Knock out everyone near camera"
+msgstr "Вырубить всех рядом с камерой"
+
+msgid "Kill everyone near camera"
+msgstr "Убей всех рядом с камерой"
+
+msgid "Remove limbs near camera"
+msgstr "Удалить конечности рядом с камерой"
+
+msgid "Ally with all factions"
+msgstr "Союзник со всеми фракциями"
+
+msgid "Set time to the hour above"
+msgstr "Установить время до часа выше"
+
+msgid "Remove every NPC's limbs"
+msgstr "Удалите все конечности NPC"
+
+msgid "Skills: select a character"
+msgstr "Навыки: выберите персонажа"
+
+msgid "CheatMenu: set time: type an hour from 0 to 23.99"
+msgstr "CheatMenu: установленное время: набрать час от 0 до 23.99"
+
+msgid "Free research (no artifacts)"
+msgstr "Бесплатные исследования (без артефактов)"
+
+msgid "Free construction (no materials)"
+msgstr "Бесплатное строительство (без материалов)"
+
+msgid "Generators: full power, no fuel"
+msgstr "Генераторы: полная мощность, без топлива"
+
+msgid "Fill storages near camera"
+msgstr "Заполнить хранилища рядом с камерой"
+
+msgid "Grow farms near camera"
+msgstr "Ускорить созревание урожая рядом с камерой"
+
+msgid "Ruin buildings near camera"
+msgstr "Разрушить здания рядом с камерой"
+
+msgid "Repair ruins near camera"
+msgstr "Восстановить руины рядом с камерой"
+
+msgid "Spawn items (selected)"
+msgstr "Spawn items (выбранный)"
+
+msgid "Give 1"
+msgstr "Дай 1"
+
+msgid "Give 10"
+msgstr "Дай 10"
+
+msgid "Level (1-99)"
+msgstr "Уровень (1-99)"
+
+msgid "Search:"
+msgstr "Поиск:"
+
+msgid "Skills: "
+msgstr "Навыки: "
+
+msgid "XP per skill..."
+msgstr "XP для каждого навыка..."
+
+msgid "Travel to town"
+msgstr "Путешествие в город"
+
+msgid "Spawn squad at camera"
+msgstr "Отряд Спауна в камере"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Cheat Menu (F8)"
+msgstr "Меню читов (F8)"
+
+msgid "Quick cheats"
+msgstr "Быстрые читы"
+
+msgid "God mode (squad)"
+msgstr "Неуязвимость отряда"
+
+msgid "No hunger"
+msgstr "Отключить голод"
+
+msgid "No encumbrance"
+msgstr "Без перегруза"
+
+msgid "Selected character..."
+msgstr "Выбранный персонаж…"
+
+msgid "Base and research..."
+msgstr "База и исследования…"
+
+msgid "World and travel..."
+msgstr "Мир и путешествия…"
+
+msgid "Spawn items..."
+msgstr "Создать предметы…"
+
+msgid "Game rules..."
+msgstr "Правила игры…"
+
+msgid "Fun modes..."
+msgstr "Особые режимы…"
+
+msgid "Press a key (Esc cancels)"
+msgstr "Нажмите клавишу (Esc отменяет)"
+
+msgid "Weather immunity (squad)"
+msgstr "Защита от непогоды (отряд)"
+
+msgid "Perfect stealth (squad)"
+msgstr "Идеальная скрытность (отряд)"
+
+msgid "Weightless items (squad)"
+msgstr "Невесомые предметы (отряд)"
+
+msgid "Infinite consumables (squad)"
+msgstr "Бесконечные расходные материалы (отряд)"
+
+msgid "Restock selected trader"
+msgstr "Выбранный трейдер"
+
+msgid "Instant research"
+msgstr "Мгновенное исследование"
+
+msgid "Travel to town..."
+msgstr "Путешествие в город..."
+
+msgid "Spawn squad at camera..."
+msgstr "Отряд Спауна в камере..."
+
+msgid "Trade and crime"
+msgstr "Торговля и преступность"
+
+msgid "NPC modes"
+msgstr "Режимы NPC"
+
+msgid "Every NPC is a 100-skill beast"
+msgstr "Каждый NPC — это 100-километровый зверь."
+
+msgid "Every NPC is a weakling"
+msgstr "Каждый NPC является слабым."
+
+msgid "Invincible NPCs"
+msgstr "Непобедимые NPC"
+
+msgid "Fast NPCs (x3 run speed)"
+msgstr "Быстрые NPC (x3 Run Speed)"
+
+msgid "Strong NPCs (x10 damage)"
+msgstr "Сильные NPC (ущерб x10)"
+
+msgid "Chaos: random relations"
+msgstr "Хаос: случайные отношения"
+
+msgid "Raids: random squad every 3 min"
+msgstr "Рейды: случайный отряд каждые 3 минуты"
+
+msgid "Near the camera"
+msgstr "Рядом с камерой"
+
+msgid "These can break your save."
+msgstr "Они могут сломать ваше спасение."
+
+msgid "Back it up first."
+msgstr "Сначала поддержите."
+
+msgid "CheatMenu: travel to "
+msgstr "CheatMenu: Путешествие "
+
+msgid "Next weather here"
+msgstr "Следующая погода здесь"
+
+msgid "Unlock doors near camera"
+msgstr "Разблокировать двери рядом с камерой"
+
+msgid "Level editor (unstable)"
+msgstr "Редактор уровней (нестабильный)"
+
+msgid "cheat-act-Free camera"
+msgstr "чит-акт-бесплатная камера"
+
+msgid "Free camera"
+msgstr "Бесплатная камера"
+
+msgid "Next season here"
+msgstr "Следующий сезон здесь"
+
+msgid "Towns and buildings"
+msgstr "Города и здания"
+
+msgid "Take over town of selected"
+msgstr "Захватите выбранный город"
+
+msgid "Town alarm on (selected)"
+msgstr "Городская сигнализация (выбрана)"
+
+msgid "Town alarm off (selected)"
+msgstr "Городская сигнализация отключена (выбрана)"
+
+msgid "CheatMenu: weather "
+msgstr "CheatMenu: погода "
+
+msgid "CheatMenu: season "
+msgstr "CheatMenu: сезон "
+
+msgid "Center"
+msgstr "Центр"
+
+msgid "Move speed (squad)"
+msgstr "Скорость отряда"
+
+msgid "Damage (squad)"
+msgstr "Урон отряда"
+
+msgid "Skill XP (squad)"
+msgstr "Опыт навыков отряда"
+
+msgid "Construction speed"
+msgstr "Скорость строительства"
+
+msgid "Production speed"
+msgstr "Скорость производства"
+
+msgid "Research speed"
+msgstr "Скорость исследования"
+
+msgid "Blood recovery"
+msgstr "Восстановление крови"
+
+msgid "Wound healing"
+msgstr "Заживление ран"
+
+msgid "Knockout time"
+msgstr "Время нокаута"
+
+msgid "Time until starving"
+msgstr "Время до голодания"
+
+msgid "Item prices"
+msgstr "Цены на предметы"
+
+msgid "Carry weight"
+msgstr "Нести вес"
+
+msgid "Prison time"
+msgstr "Время в тюрьме"
+
+msgid "Max squad size"
+msgstr "Размер отряда Макс"
+
+msgid "Squad..."
+msgstr "Отряд…"
+
+msgid "Factions..."
+msgstr "Фракции…"
+
+msgid "Experimental..."
+msgstr "Экспериментальные функции…"
+
+msgid "Movement speed (squad)"
+msgstr "Скорость отряда"
+
+msgid "Actions"
+msgstr "Действия"
+
+msgid "Categories"
+msgstr "Категории"
+
+msgid "Character"
+msgstr "Персонаж"
+
+msgid "Experimental"
+msgstr "Экспериментальные функции"
+
+msgid "Factions"
+msgstr "Фракции"
+
+msgid "Health"
+msgstr "Здоровье"
+
+msgid "Multipliers"
+msgstr "Множители"
+
+msgid "Options"
+msgstr "Настройки"
+
+msgid "Protection"
+msgstr "Защита"
+
+msgid "Research"
+msgstr "Исследования"
+
+msgid "Travel"
+msgstr "Путешествия"
+
+msgid "Manufacturer"
+msgstr "Производитель"
+
+msgid "Quality"
+msgstr "Качество"
+
+msgid "Standard"
+msgstr "Стандартное"
+
+msgid "not changed"
+msgstr "без изменений"
+
+msgid "off"
+msgstr "выкл."

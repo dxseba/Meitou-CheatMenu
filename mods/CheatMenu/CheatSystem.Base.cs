@@ -54,10 +54,10 @@ internal sealed partial class CheatSystem
 
     static string Said(BaseDeedKind which, int count) => which switch
     {
-        BaseDeedKind.FillStorages => $"CheatMenu: filled {count} storage slots",
-        BaseDeedKind.GrowFarms => $"CheatMenu: grew {count} farms",
-        BaseDeedKind.Ruin => $"CheatMenu: ruined {count} buildings",
-        _ => $"CheatMenu: repaired {count} buildings",
+        BaseDeedKind.FillStorages => (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Меню читов: заполнено ячеек хранилищ — {count}" : $"CheatMenu: filled {count} storage slots"),
+        BaseDeedKind.GrowFarms => (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Меню читов: урожай созрел на фермах — {count}" : $"CheatMenu: grew {count} farms"),
+        BaseDeedKind.Ruin => (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Меню читов: разрушено зданий — {count}" : $"CheatMenu: ruined {count} buildings"),
+        _ => (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Меню читов: отремонтировано зданий — {count}" : $"CheatMenu: repaired {count} buildings"),
     };
 
     void BaseUpkeep(World world)

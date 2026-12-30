@@ -74,7 +74,7 @@ internal sealed partial class CheatSystem
             count++;
         }
 
-        world.Post($"CheatMenu: unlocked {count} doors");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Меню читов: открыто дверей — {count}" : $"CheatMenu: unlocked {count} doors"));
     }
 
     static void Restock(World world, CharacterId trader)
@@ -87,7 +87,7 @@ internal sealed partial class CheatSystem
             return;
         }
 
-        world.Post("CheatMenu: restock: click a trader first");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Меню читов: сначала выберите торговца." : "CheatMenu: restock: click a trader first"));
     }
 
     /// <summary>The town site the character stands in; -1 for none or a character not in the world.</summary>
@@ -99,13 +99,13 @@ internal sealed partial class CheatSystem
         int site = TownOf(world, id);
         if (site < 0 || data.FactionId(world.Player.Faction) is not { } player)
         {
-            world.Post("CheatMenu: take over: the selected character is in no town");
+            world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Меню читов: для захвата города выберите персонажа в городе." : "CheatMenu: take over: the selected character is in no town"));
             return;
         }
 
         _taken.Add(site);
         Own(site, player);
-        world.Post("CheatMenu: took over " + data.Sites[site].Town.ShownName());
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Меню читов: захвачено — " : "CheatMenu: took over ") + data.Sites[site].Town.ShownName());
     }
 
     /// <summary>The town's record, with the player's faction, in its place (nothing when it is the player's already).</summary>
@@ -122,7 +122,7 @@ internal sealed partial class CheatSystem
         int site = TownOf(world, id);
         if (site < 0 || world.Systems.OfType<CrimeSystem>().FirstOrDefault() is not { } crime)
         {
-            world.Post("CheatMenu: alarm: the selected character is in no town");
+            world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Меню читов: нельзя поднять тревогу за пределами города." : "CheatMenu: alarm: the selected character is in no town"));
             return;
         }
 

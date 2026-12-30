@@ -183,7 +183,7 @@ internal sealed partial class CheatSystem
 
         var home = data.Sites.MinBy(s => Vector3.DistanceSquared(s.Position, at))!;
         int platoon = population.SpawnPlatoon(world, faction, template, home.Index, new Vector2(at.X, at.Z), RaidNear, RaidFar);
-        world.Post(platoon >= 0 ? $"CheatMenu: squad {template}" : $"CheatMenu: squad {template} not spawned");
+        world.Post(platoon >= 0 ? (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Меню читов: отряд {template}" : $"CheatMenu: squad {template}") : (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Меню читов: не удалось создать отряд {template}" : $"CheatMenu: squad {template} not spawned"));
         return platoon >= 0;
     }
 
@@ -237,7 +237,7 @@ internal sealed partial class CheatSystem
 
             var made = population.SpawnIntoPlayerSquad(world, cold.SquadId, cold.RecordId, new Vector2(_camera.X, _camera.Z),
                 new SpawnOptions(1, IgnoreCaps: true));
-            world.Post(made.IsNone ? $"CheatMenu: {cold.Name} not cloned" : $"CheatMenu: {cold.Name} cloned");
+            world.Post(made.IsNone ? (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Меню читов: не удалось создать копию персонажа {cold.Name}" : $"CheatMenu: {cold.Name} not cloned") : (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Меню читов: создана копия персонажа {cold.Name}" : $"CheatMenu: {cold.Name} cloned"));
         }
     }
 
@@ -254,7 +254,7 @@ internal sealed partial class CheatSystem
         }
 
         int joined = ids.Count(id => population.JoinPlayerSquad(world, id, squad));
-        world.Post($"CheatMenu: recruited {joined} of {ids.Count}");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Меню читов: завербовано {joined} из {ids.Count}" : $"CheatMenu: recruited {joined} of {ids.Count}"));
     }
 
     /// <summary>Finish buildings near camera: every unfinished site within 300 of the camera's point completes, as a last builder's step.</summary>
@@ -271,7 +271,7 @@ internal sealed partial class CheatSystem
             if (Finisher.Finish(world, construction, site)) done++;
         }
 
-        world.Post($"CheatMenu: finished {done} buildings");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Меню читов: завершено построек — {done}" : $"CheatMenu: finished {done} buildings"));
     }
 
     void SpawnAtCamera(World world, string template)
